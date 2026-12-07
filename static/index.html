@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MotoYa: pide un mototaxi en Trinidad con tarifa fija y conductor verificado.">
+  <title>MotoYa · Puente Tecnología-Negocio</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" onclick="location.href='/'">
+      <span class="brand-mark">M</span>
+      <span class="brand-name">Moto<span>Ya</span></span>
+      <span class="brand-tag">Trinidad · Beni</span>
+    </div>
+    <div class="topbar-right" id="topbar-right"></div>
+  </header>
+
+  <main id="app" class="app">
+    <div class="loading">Cargando MotoYa…</div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    MotoYa · Prototipo funcional · Stack: Python + SQLite + HTML/JS · Bs 0 en licencias
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

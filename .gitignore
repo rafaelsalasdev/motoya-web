@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Base de datos generada al iniciar
+data/*.db
+data/*.db-journal
+data/*.sqlite
+!data/.gitkeep
+
+# Herramientas locales y binarios grandes
+tools/
+*.exe
+
+# Entorno y logs
+.env
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
